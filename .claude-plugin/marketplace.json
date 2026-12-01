@@ -1,0 +1,15 @@
+{
+  "name": "guiones-virales-maestria",
+  "description": "Guiones Virales · Código MaestrIA",
+  "owner": {
+    "name": "Código MaestrIA"
+  },
+  "plugins": [
+    {
+      "name": "guiones-virales-maestria",
+      "displayName": "Guiones Virales · Código MaestrIA",
+      "source": "./",
+      "description": "Guiones de videos cortos virales en español: tema a guion, adaptar un reel viral y revisar tu guion"
+    }
+  ]
+}

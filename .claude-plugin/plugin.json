@@ -1,0 +1,16 @@
+{
+  "name": "guiones-virales-maestria",
+  "displayName": "Guiones Virales · Código MaestrIA",
+  "description": "Escribe guiones de videos cortos virales (Reels, TikTok, Shorts) en español: de un tema a guion, adapta un reel viral a tu nicho o revisa y puntúa tu guion",
+  "version": "1.0.0",
+  "author": {
+    "name": "Código MaestrIA"
+  },
+  "keywords": [
+    "guiones",
+    "reels",
+    "tiktok",
+    "videos",
+    "español"
+  ]
+}
